@@ -96,31 +96,10 @@ AI-Powered Software Developer | Building Intelligent & Real-World Solutions 🚀
 
 ---
 
-## 📌 Featured Projects
-
-🔹 **DSA & LeetCode Solutions**  
-A collection of Data Structures and Algorithms problems and solutions.
-
-🔹 **Web Development Projects**  
-A collection of projects built while learning modern web development.
-
-🔹 **AI & Data Science Projects**  
-Exploring data analysis, machine learning and AI-powered applications.
-
----
-
 ## 📊 GitHub Activity
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sahilsheikh-ai&show_icons=true&theme=tokyonight&hide_border=true" />
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sahilsheikh-ai&theme=tokyonight&hide_border=true" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=sahilsheikh-ai&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" />
 </p>
 
 ---
@@ -128,7 +107,11 @@ Exploring data analysis, machine learning and AI-powered applications.
 ## 🌐 Connect With Me
 
 💼 LinkedIn: Add your LinkedIn profile here
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/sahil-shaikh-fsd1">
+    <img src="https://img.shields.io/badge/LinkedIn-Sahil%20Sheikh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 ---
 
 <p align="center">
