@@ -10,15 +10,7 @@ AI-Powered Software Developer | Building Intelligent & Real-World Solutions 🚀
 
 🎓 Final-year B.Tech student in **Artificial Intelligence & Data Science at MITCSN**
 
-💻 Aspiring **AI-Powered Software Developer**
-
 📚 Currently learning **Java, DSA, Web Development, Git & GitHub**
-
-🤖 Interested in building **AI-powered applications and real-world software solutions**
-
-🎯 Goal: To grow as a software developer and build impactful technology solutions
-
----
 
 # 🛠️ Skills & Technologies
 
