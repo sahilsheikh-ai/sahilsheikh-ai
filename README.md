@@ -8,7 +8,7 @@ AI-Powered Software Developer | Building Intelligent & Real-World Solutions 🚀
 
 ## 👨‍💻 About Me
 
-🎓 Final-year B.Tech student in **Artificial Intelligence & Data Science at MITCSN**
+🎓 Final-year B.Tech student in **Artificial Intelligence & Data Science at MIT CSN**
 
 📚 Currently learning **Java, DSA, Web Development, Git & GitHub**
 
